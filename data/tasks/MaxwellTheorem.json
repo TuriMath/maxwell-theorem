@@ -1,0 +1,14 @@
+{
+  "slug": "MaxwellTheorem",
+  "issue": "TuriMath/maxwell-theorem#1",
+  "tier": 3,
+  "source": "Wikipedia 'Maxwell's theorem' (Equivalent statements); Bryc 1995 p.1; Feller II p.187; Maxwell 1860 Prop. IV",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["iIndepFun.integral_fun_prod_eq_prod_integral", "iIndepFun.comp", "MeasureTheory.Measure.ext_of_charFun", "MeasureTheory.charFun_neg", "MeasureTheory.norm_charFun_le_one", "MeasureTheory.continuous_charFun", "ProbabilityTheory.charFun_gaussianReal", "map_real_smul", "Matrix.vecMulVec_mul_vecMulVec", "Matrix.dotProduct_mulVec"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Characteristic-function proof. Independence gives Phi(t)=prod phi_j(t_j); a Householder reflection (exists_orth) turns invariance into Phi u = Phi w for |u|=|w|; hence all marginals equal one even psi with psi a * psi b = psi sqrt(a^2+b^2). Analysis.lean: continuous additive on [0,inf) is linear (extend to an additive map on R, then map_real_smul), giving psi = exp(-c a^2); ext_of_charFun finishes. No density, moment or continuity hypotheses used; v=0 included."
+}

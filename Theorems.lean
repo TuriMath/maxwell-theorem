@@ -2,3 +2,5 @@
 import Theorems.MaxwellTheorem.A
 import Theorems.MaxwellTheorem.B
 import Theorems.MaxwellTheorem.Equiv
+import Theorems.MaxwellTheorem.Analysis
+import Theorems.MaxwellTheorem.Proof
