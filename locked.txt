@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+041051b899b9469a101b96a2abca83bcef378248520776d8c851024bb34d6677  Theorems/MaxwellTheorem/A.lean
+11fd9b746c7f1197e57632de139a27bf3a1c67158540a16bfc509562a247bfcc  Theorems/MaxwellTheorem/B.lean
+6c0eb66d8fd1bad0ecfa520688cb8f55f2a563bc19247ce8d52f205c816458d1  Theorems/MaxwellTheorem/Equiv.lean
